@@ -9,6 +9,7 @@
     d. solicite una letra e imprima si es vocal o consonante.
     e. solicite 3 números e imprima “creciente” si los tres números
     están en orden creciente, “decreciente” si están*/
+
 public class ej1 {
 
     public ej1() {

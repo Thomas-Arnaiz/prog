@@ -4,8 +4,6 @@
 50, y lo muestre por pantalla en caso de ser múltiplo de 2 o 3, sino
 muestre un mensaje que informe dicha situación.*/
 
-
-
 public class ej3 {
     
     public ej3() {

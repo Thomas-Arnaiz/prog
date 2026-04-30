@@ -4,6 +4,9 @@ caracter dígito o caracter letra minúscula, imprima si es dígito o
 letra minúscula, y si es letra minúscula imprimir si es vocal o
 consonante.
  */
+
+import tp5.Utils;
+
 public class Ej7b {
 
     public static void main(String[] args) {

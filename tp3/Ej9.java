@@ -3,6 +3,8 @@
 ese método para calcular el máximo de una serie de números
 ingresados por el usuario (20 números en total). */
 
+import tp5.Utils;
+
 public class Ej9 {
     
     public static void main(String[] args) {

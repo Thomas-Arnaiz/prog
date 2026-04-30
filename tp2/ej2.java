@@ -7,8 +7,6 @@ ese mes. En el caso de que ingrese 2 como número de mes
 dependiendo si es bisiesto o no con la siguiente sentencia:
 ((anio % 4 == 0) && ((anio % 100 != 0) || (anio % 400 == 0))) */
 
-
-
 public class ej2 {
     
     public ej2() {

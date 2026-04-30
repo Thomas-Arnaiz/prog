@@ -4,10 +4,6 @@
 y 999, y muestre un mensaje de cuántos dígitos tiene. Además, si
 tiene 3 dígitos debe informar qué número es.*/
 
-
-
-
-
 public class ej4 {
     public ej4() {
     }

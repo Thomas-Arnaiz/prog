@@ -6,6 +6,8 @@ carácter ingresado. Si se ingresó el carácter ‘a’ debe realizar la
 suma, para ‘b’ la resta, para ‘c’ la multiplicación y para ‘d’ la
 división entre ambos números ‘*/
 
+import tp5.Utils;
+
 public class Ej7 {
 
     public static void main(String[] args) {
